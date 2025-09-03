@@ -1,0 +1,5 @@
+langchain_text_splitters
+langchain_experimental
+langchain_community
+langchain_openai
+sentence_transformers

@@ -1,0 +1,100 @@
+Birender Singh 
+Data Scientist 
+birender1332.11@gmail.com | +1 (669) 214 9864 |San Jose, CA 
+Github | LinkedIn |Kaggle  
+SUMMARY 
+Results-driven Data Scientist with 7+ years of experience in machine learning, large-scale data processing, and 
+cloud-based analytics. Expert in Python, PySpark, SQL, and Airflow for building scalable data pipelines and 
+production-ready ML systems on GCP (Dataproc, BigQuery, Cloud Run). Proven track record in batch modeling, 
+KPI monitoring, and customer retention analytics across subscription and marketing domains. Skilled in MLOps 
+practices including CI/CD, model monitoring, and pipeline automation. Delivered business-critical solutions at 
+Hypergiant and Visa that reduced manual workflows by 90% and improved key operational metrics by over 60%. 
+Strong collaborator with cross-functional teams, with expertise in causal inference, experiment design, and 
+deploying ML models in distributed systems. 
+EXPERIENCE  
+Visa   
+May 2022 – present 
+Senior Data Scientist 
+Fremont, CA 
+● Conversational AI Optimization: Built a LLAMA-based RAG chatbot on GCP, reducing agent onboarding 
+time by 80% and lowering manual documentation errors by 50%, enhancing internal efficiency. 
+● Marketing Workflow Automation: Automated handover updates for 30+ agents using batch data pipelines, 
+cutting manual overhead by 90% and improving daily operational readiness. 
+● Anomaly Detection & Monitoring: Developed a patented matrix factorization model using Apache Spark to 
+flag anomalies in real-time, reducing log review time by 60%. 
+● Self-Healing Model Pipeline: Built a Python-driven auto-tuning system to flag false positives, trigger code 
+changes, and create GitLab pull requests, saving over 10 hours weekly. 
+Hypergiant 
+Senior Machine Learning Engineer 
+April 2021 – May 2022 
+Pleasanton, CA 
+● Scalable Inference Infrastructure: Designed a production-grade Azure Kubernetes architecture handling 
+100K+ inference requests/day with 99.99% uptime for marketing-related models. 
+● NLP-Driven Query Analysis: Implemented BERT + KMeans models to segment and prioritize customer 
+queries, increasing response efficiency by 60% and improving SLA adherence. 
+● Real-Time KPI Monitoring: Developed Grafana and Prometheus dashboards for ML observability, reducing 
+error detection time by 40% and improving trust in deployed models. 
+● Cross-Team Model Enablement: Partnered with product and analytics teams to align modeling outputs with 
+core KPIs, reducing experimentation turnaround by 30%. 
+Zscaler  
+Machine Learning Engineer 
+Feb 2020 – April 2021 
+San Jose, CA 
+● Behavior-Based Risk Modeling: Co-developed a patented UEBA system for 10M+ users to detect abnormal 
+behavioral patterns and prevent insider threats using ML-based scoring. 
+● Malware Detection at Scale: Delivered a production-ready XGBoost model on Kubeflow and BigQuery, 
+supporting 100+ enterprise clients with low-latency threat identification. 
+● High-Efficiency Model Migration: Shifted GPU-based anomaly clustering (t-SNE) to BigQuery ML, cutting 
+cloud compute costs by 90% without sacrificing performance. 
+● Cloud-Native Fraud Infrastructure: Integrated anomaly detection systems into cloud platforms, enabling 24/7 
+fraud alerting with near real-time precision. 
+RS Technologies 
+Big Data Engineer 
+Jul 2015 – Aug 2018 
+Noida, India 
+● ETL Workflow Modernization: Migrated manual Hive processes to Azure Data Factory, reducing daily ETL 
+cycles by 70% and enhancing long-term data consistency. 
+● End-to-End ML Automation: Built scalable ML pipelines on Azure Databricks, reducing manual input by 80% 
+and accelerating model deployment across business teams. 
+● Distributed Model Training: Leveraged Apache Spark for training pipelines, reducing model training time 
+from days to hours, enabling rapid experimentation. 
+● Business-Aligned Data Modeling: Connected automated pipelines with downstream analytics workflows, 
+improving decision-making speed and data traceability. 
+TECHNICAL KNOWLEDGE 
+● Programming Languages: Python, R, Bash, Scala, PySpark, JavaScript 
+● Cloud Platforms: AWS, Azure, GCP, IBM 
+● Databases: SQL, NoSQL, Hadoop, HDFS, Hive, Snowflake 
+● Big Data & Processing: Apache Spark, Amazon Kinesis, Databricks 
+● Machine Learning Frameworks: TensorFlow, PyTorch, Scikit-learn, Pandas 
+● Gen AI: Mistral, LLAMA, GPT-4o, Zephyr 
+● Gen AI Frameworks: LangChain, Amazon Bedrock, Jarvis 
+● Data Engineering: End-to-End Data Pipelines, Batch Modeling, Scalable Workflows, Real-Time Data 
+Streaming 
+● Statistical & Causal Methods: Experiment Design, Hypothesis Testing, Causal Inference, Incrementality 
+Testing 
+● Marketing & Product Analytics: Customer Retention, Campaign Effectiveness, KPI Monitoring, Budget 
+Allocation Modeling 
+● Visualization & Reporting: Looker, Power BI, Tableau, Hex.tech, Sigma Computing, ggplot, matplotlib, Data 
+Storytelling 
+● DevOps & Orchestration Tools: Git, Docker, Kubernetes, GitLab, CI/CD, Airflow 
+● Soft Skills: Strategic Thinking, Executive Communication, Cross-Functional Collaboration, Stakeholder 
+Management, Mentorship, Analytical Thinking 
+EDUCATION  
+University at Buffalo, SUNY 
+Master of Science in Computer Science and Engineering 
+Birla Institute of Technology, Mesra 
+Bachelor of Engineering in Computer Science and Engineering 
+PUBLICATIONS AND PATENT 
+Feb 2020 
+Buffalo, NY 
+May 2015 
+Ranchi, India 
+● [Patent] Gen AI Based Transitive Access Detection - Using LLM to generate Graphs from users sign-in 
+logs. 
+● [Patent] Machine Learning-based user and entity behavior analysis for network security  
+● [Patent] Machine Learning-based unauthorized service account access detection system and method therefor.  
+● [Patent] Matrix Factorization - Based Dynamic Scoring System for Enhanced User Entity Behavior Analytics.  
+● [MS Thesis] Best Beam prediction using Machine Learning  
+● [IEEE Paper] Removal of defective products in an industry: Machine learning based fault detection.  
+● [IEEE Paper] Application control using Eye gesture: Controlling a web application using eye motion. 
+● [IEEE Paper] Lie Detector using image processing: Eye Blink rate detection using image processing. 
